@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Santhosh Kumar</h1>
+<h1 align="center">Hi,  I'm C.Santhosh Kumar</h1>
 
 <h3 align="center">Web Developer | Building Responsive & User-Friendly Web Applications</h3>
 
