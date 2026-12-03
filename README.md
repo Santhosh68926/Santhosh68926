@@ -52,6 +52,11 @@ A weather dashboard application with a clean and user-friendly interface.
 - **Platform:** AI-Assisted Development
 - [GitHub Repository](https://github.com/Santhosh68926/Weather-Dashboard) | [Live Demo](https://weather-dashboard-demo.vercel.app/)
 
-## 📫 Connect With Me
+## 📫Connect With Me
+
+- **Email:** [santhoshkumar68926@gmail.com](mailto:santhoshkumar68926@gmail.com)
+- **LinkedIn:** [Santhosh Kumar](https://www.linkedin.com/in/santhoshkumar170603/)
+- **Portfolio:** [View My Portfolio](https://santhosh-portfolio-alpha.vercel.app/)
+- **GitHub:** [Santhosh68926](https://github.com/Santhosh68926)
 
 - GitHub: [Santhosh68926](https://github.com/Santhosh68926)
