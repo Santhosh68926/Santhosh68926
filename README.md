@@ -58,5 +58,3 @@ A weather dashboard application with a clean and user-friendly interface.
 - **LinkedIn:** [Santhosh Kumar](https://www.linkedin.com/in/santhoshkumar170603/)
 - **Portfolio:** [View My Portfolio](https://santhosh-portfolio-alpha.vercel.app/)
 - **GitHub:** [Santhosh68926](https://github.com/Santhosh68926)
-
-- GitHub: [Santhosh68926](https://github.com/Santhosh68926)
